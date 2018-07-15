@@ -8,7 +8,7 @@ aliases:
         - el. pašto adresas
 
 description:
-    en: The string that follows , and identifies a mail box.
+    en: The string that identifies an internet mail box.
 ```
 ## rfc5322
 The [rfc5322](https://tools.ietf.org/html/rfc5322) specification.
