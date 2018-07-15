@@ -5,7 +5,9 @@ aliases:
     lt:
         - vartotojų grupė
     cn:
-        - 群
+        - 用户群
+    ru:
+        - группа пользователей
 descriptions:
     en: a logical group in a an application, that allows the separation of users by their priviledges
 ```
