@@ -23,6 +23,7 @@ descriptions:
 ## gmail 1.0
 ```yaml
 # clients=indb.Csv
+"_:extends": _:email-message#rfc-2822
 "*": _:email-message#gmail-10
 1:
   "*": _:body-text#bytes
