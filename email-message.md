@@ -14,4 +14,10 @@ descriptions:
 
 ## gmail 1.0
 ```yaml
+# clients=indb.Csv
+"*": _:email-message#gmail-10
+0:
+  "*": _:title#bytes
+1:
+  "*": _:body-text#bytes
 ```
