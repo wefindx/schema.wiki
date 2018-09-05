@@ -6,3 +6,8 @@ aliases:
 descriptions:
   en: subject of discussion
 ```
+
+## inf.li
+```yaml
+a:b
+```
