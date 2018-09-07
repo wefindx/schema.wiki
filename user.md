@@ -2,10 +2,6 @@
 extends: _:user
 ```
 
-## infinity
-```yaml
-```
-
 ## halfbakery
 ```yaml
 '*': _:user#object      
