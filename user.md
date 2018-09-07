@@ -1,7 +1,3 @@
-```yaml
-_:extends: _:user
-```
-
 ## halfbakery
 ```yaml
 '*': _:user#object      
