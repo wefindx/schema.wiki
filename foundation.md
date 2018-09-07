@@ -1,5 +1,5 @@
 ## foundationcenter.org.cn
-```
+```yaml
 '*': ''                 
 动态:                   
 - '*': ''               
