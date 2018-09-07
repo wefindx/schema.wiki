@@ -1,6 +1,5 @@
 ```yaml
-aliases:
-  en: ['user']
+_:extends: _:user
 ```
 
 ## halfbakery
