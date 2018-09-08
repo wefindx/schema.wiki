@@ -12,3 +12,17 @@ ideas:
   url: {'*': '-'}       
 username: {'*': '_:username#string'}
 ```
+
+## metaculus.com
+```yaml
+'*': ''            
+bio_html: {'*': ''}                    
+bio_text: {'*': ''}                    
+id: {'*': ''}      
+level: {'*': ''}   
+levelTitle: {'*': ''}                  
+url: {'*': ''}     
+user_id: {'*': ''} 
+username: {'*': ''}                    
+website: {'*': ''} 
+```
