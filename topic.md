@@ -11,3 +11,37 @@ descriptions:
 ```yaml
 a:b
 ```
+
+## metaculus.com
+```yaml
+'*': ''            
+activity: {'*': ''}                    
+author: {'*': ''}  
+can_use_powers: {'*': ''}              
+close_time: {'*': ''}                  
+comment_count: {'*': ''}               
+created_time: {'*': ''}                
+id: {'*': ''}      
+last_activity_time: {'*': ''}          
+metaculus_prediction:                  
+- {'*': ''}        
+page_url: {'*': ''}                    
+possibilities:     
+  type: {'*': ''}  
+prediction_timeseries:                 
+- '*': ''          
+  community_prediction: {'*': ''}      
+  distribution:    
+    avg: {'*': ''} 
+    num: {'*': ''} 
+    var: {'*': ''} 
+  num_predictions: {'*': ''}           
+  t: {'*': ''}     
+publish_time: {'*': ''}                
+resolution: {'*': ''}                  
+resolve_time: {'*': ''}                
+status: {'*': ''}  
+title: {'*': ''}   
+url: {'*': ''}     
+votes: {'*': ''}
+```
