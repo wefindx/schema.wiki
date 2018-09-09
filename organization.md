@@ -91,3 +91,147 @@
     '4': {'*': ''}      
     '5': {'*': ''}      
 ```
+
+## crunchbase.com
+```yaml
+'*': ''
+properties:
+  closed_on: {'*': ''}
+  closed_on_day: {'*': ''}
+  closed_on_month: {'*': ''}
+  closed_on_trust_code: {'*': ''}
+  closed_on_year: {'*': ''}
+  created_at: {'*': ''}
+  description: {'*': ''}
+  founded_on: {'*': ''}
+  founded_on_day: {'*': ''}
+  founded_on_month: {'*': ''}
+  founded_on_trust_code: {'*': ''}
+  founded_on_year: {'*': ''}
+  homepage_url: {'*': ''}
+  is_closed: {'*': ''}
+  name: {'*': ''}
+  num_employees_max: {'*': ''}
+  num_employees_min: {'*': ''}
+  num_employees_range: {'*': ''}
+  number_of_employees: {'*': ''}
+  number_of_investments: {'*': ''}
+  permalink: {'*': ''}
+  primary_role: {'*': ''}
+  role_company: {'*': ''}
+  secondary_role_for_profit: {'*': ''}
+  short_description: {'*': ''}
+  total_funding_usd: {'*': ''}
+  updated_at: {'*': ''}
+relationships:
+  categories:
+    items:
+    - '*': ''
+      created_at: {'*': ''}
+      name: {'*': ''}
+      path: {'*': ''}
+      type: {'*': ''}
+      updated_at: {'*': ''}
+      uuid: {'*': ''}
+    paging:
+      first_page_url: {'*': ''}
+      sort_order: {'*': ''}
+      total_items: {'*': ''}
+  current_team:
+    items:
+    - '*': ''
+      created_at: {'*': ''}
+      first_name: {'*': ''}
+      last_name: {'*': ''}
+      path: {'*': ''}
+      started_on: {'*': ''}
+      started_on_trust_code: {'*': ''}
+      title: {'*': ''}
+      updated_at: {'*': ''}
+    paging:
+      first_page_url: {'*': ''}
+      sort_order: {'*': ''}
+      total_items: {'*': ''}
+  founders:
+    items:
+    - '*': ''
+      created_at: {'*': ''}
+      name: {'*': ''}
+      path: {'*': ''}
+      type: {'*': ''}
+      updated_at: {'*': ''}
+    paging:
+      first_page_url: {'*': ''}
+      sort_order: {'*': ''}
+      total_items: {'*': ''}
+  funding_rounds:
+    items:
+    - '*': ''
+      created_at: {'*': ''}
+      name: {'*': ''}
+      path: {'*': ''}
+      type: {'*': ''}
+      updated_at: {'*': ''}
+    paging:
+      first_page_url: {'*': ''}
+      sort_order: {'*': ''}
+      total_items: {'*': ''}
+  headquarters:
+    items:
+    - '*': ''
+      city: {'*': ''}
+      city_path: {'*': ''}
+      country: {'*': ''}
+      country_path: {'*': ''}
+      created_at: {'*': ''}
+      latitude: {'*': ''}
+      longitude: {'*': ''}
+      name: {'*': ''}
+      postal_code: {'*': ''}
+      region: {'*': ''}
+      region_path: {'*': ''}
+      street_1: {'*': ''}
+      street_2: {'*': ''}
+      type: {'*': ''}
+      updated_at: {'*': ''}
+    paging:
+      first_page_url: {'*': ''}
+      sort_order: {'*': ''}
+      total_items: {'*': ''}
+  offices:
+    items:
+    - '*': ''
+      city: {'*': ''}
+      city_path: {'*': ''}
+      country: {'*': ''}
+      country_path: {'*': ''}
+      created_at: {'*': ''}
+      latitude: {'*': ''}
+      longitude: {'*': ''}
+      name: {'*': ''}
+      postal_code: {'*': ''}
+      region: {'*': ''}
+      region_path: {'*': ''}
+      street_1: {'*': ''}
+      street_2: {'*': ''}
+      type: {'*': ''}
+      updated_at: {'*': ''}
+    paging:
+      first_page_url: {'*': ''}
+      sort_order: {'*': ''}
+      total_items: {'*': ''}
+  websites:
+    items:
+    - '*': ''
+      created_at: {'*': ''}
+      title: {'*': ''}
+      type: {'*': ''}
+      updated_at: {'*': ''}
+      url: {'*': ''}
+    paging:
+      first_page_url: {'*': ''}
+      sort_order: {'*': ''}
+      total_items: {'*': ''}
+type: {'*': ''}
+uuid: {'*': ''}
+```
