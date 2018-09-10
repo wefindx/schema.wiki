@@ -90,3 +90,25 @@ relationships:
 type: {'*': ''}
 uuid: {'*': ''}
 ```
+
+## specialdatabases.com
+```yaml
+'*': ''
+ID: {'*': ''}
+CompanyName: {'*': ''}
+emailaddress': {'*': ''}
+ContactName': {'*': ''}
+ContactJobTitle': {'*': ''}
+PhoneNumber': {'*': ''}
+FaxNumber': {'*': ''}
+Address': {'*': ''}
+Address2extra': {'*': ''}
+Address3Extra': {'*': ''}
+Town_or_City': {'*': ''}
+County': {'*': ''}
+Postcode': {'*': ''}
+Region': {'*': ''}
+Country': {'*': ''}
+BusinessType': {'*': ''}
+WebAddress': {'*': ''}
+```
