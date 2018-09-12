@@ -10,7 +10,6 @@ descriptions:
 ## inf.li
 ```yaml
 '*': ''
-'-': {'*': ''}
 _id: {'*': ''}
 fields:
   blockchain: {'*': ''}
