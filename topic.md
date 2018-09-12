@@ -9,7 +9,32 @@ descriptions:
 
 ## inf.li
 ```yaml
-a:b
+'*': ''
+'-': {'*': ''}
+_id: {'*': ''}
+fields:
+  blockchain: {'*': ''}
+  body: {'*': ''}
+  categories:
+  - {'*': ''}
+  comment_count: {'*': ''}
+  created_date: {'*': ''}
+  data: {'*': ''}
+  editors:
+  - {'*': ''}
+  is_draft: {'*': ''}
+  languages: {'*': ''}
+  owner: {'*': ''}
+  parents:
+  - {'*': ''}
+  source: {'*': ''}
+  title: {'*': ''}
+  type: {'*': ''}
+  unsubscribed:
+  - {'*': ''}
+  updated_date: {'*': ''}
+model: {'*': ''}
+pk: {'*': ''}
 ```
 
 ## metaculus.com
