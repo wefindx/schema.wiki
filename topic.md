@@ -34,6 +34,7 @@ fields:
   updated_date: {'*': ''}
 model: {'*': ''}
 pk: {'*': ''}
+type: {'*': ''}
 ```
 
 ## metaculus.com
