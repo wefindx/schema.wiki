@@ -1,31 +1,3 @@
-## barbora.lt
-```yaml
-"*": ''
-type:
-  "*": ''
-properties:
-  image:
-    "*": ''
-  name:
-    "*": ''
-  offers:
-    type:
-      "*": ''
-    properties:
-      priceCurrency:
-        "*": ''
-      price:
-        "*": ''
-      availability:
-        "*": ''
-path:
-  "*": ''
-image_url:
-  "*": ''
-image_data:
-  "*": ''
-```
-
 ## crunchbase.com
 ```yaml
 '*': ''
@@ -97,4 +69,32 @@ relationships:
       total_items: {'*': ''}
 type: {'*': ''}
 uuid: {'*': ''}
+```
+
+## barbora.lt
+```yaml
+"*": ''
+type:
+  "*": ''
+properties:
+  image:
+    "*": ''
+  name:
+    "*": ''
+  offers:
+    type:
+      "*": ''
+    properties:
+      priceCurrency:
+        "*": ''
+      price:
+        "*": ''
+      availability:
+        "*": ''
+path:
+  "*": ''
+image_url:
+  "*": ''
+image_data:
+  "*": ''
 ```
