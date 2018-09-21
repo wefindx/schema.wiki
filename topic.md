@@ -70,3 +70,41 @@ title: {'*': ''}
 url: {'*': ''}     
 votes: {'*': ''}
 ```
+
+## community.singularitynet.io
+```yaml
+'*': ''
+categories:
+- {'*': ''}
+content_encoded: {'*': ''}
+copyright: {'*': ''}
+description: {'*': ''}
+docs: {'*': ''}
+generator: {'*': ''}
+image: {'*': ''}
+items:
+- '*': ''
+  author: {'*': ''}
+  categories:
+  - {'*': ''}
+  comments: {'*': ''}
+  content_encoded: {'*': ''}
+  description: {'*': ''}
+  enclosures:
+  - {'*': ''}
+  guid: {'*': ''}
+  link: {'*': ''}
+  pub_date: {'*': ''}
+  source:
+    title: {'*': ''}
+    url: {'*': ''}
+  title: {'*': ''}
+language: {'*': ''}
+last_build_date: {'*': ''}
+link: {'*': ''}
+managing_editor: {'*': ''}
+pub_date: {'*': ''}
+title: {'*': ''}
+ttl: {'*': ''}
+web_master: {'*': ''}
+```
