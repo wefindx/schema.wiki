@@ -5,5 +5,5 @@ aliases:
 
 # test1
 ```yaml
-{'field1': {'*': ''}, 'field2': {'field3': {'*': ''}}, '*': ''}
+{'field1': {'*': '_:username#string'}, 'field2': {'field3': {'*': '_:age#float-years'}}, '*': ''}
 ```
