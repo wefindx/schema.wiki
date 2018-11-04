@@ -1,6 +1,8 @@
 ```yaml
 aliases:
   en: ['example']
+  cn: ['例子']
+  lt: ['pavyzdys']
 ```
 
 # test1
