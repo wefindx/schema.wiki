@@ -14,7 +14,7 @@ aliases:
 ```yaml
 field1: {'*': '_:username#string'}
 field2:
-  '*': _:properties
+  '*': _:payload
   properties:
     '*': _:properties
     field3: {'*': '_:age#float'}
