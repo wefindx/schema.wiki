@@ -14,9 +14,14 @@ author:
   username: {'*': '_:username#string'}           
 body: {'*': '_:body-text#string'}                
 category: {'*': '_:category#string'}             
-links:                  
-- {'*': '_:link#object', date: '_:creation-date#isodate', last_modified: '_:last-updated#date',   
-  link: '_:url#url', title: '_:title#string', userlink: '_:userlink#url'}                         
+links:
+  - '*': '_:link#object'
+    date: {'*': '_:creation-date#isodate'}
+    last_modified: {'*': '_:last-updated#date'}
+    link: {'*': '_:url#url'}
+    title: {'*': '_:title#string'}
+    userlink: {'*': '_:userlink#url'}
+    username: {'*': '_:username#string'}                        
 subcategory: {'*': '_:subcategory#string'}       
 title: {'*': '_:title#string'}                   
 votes:                  
