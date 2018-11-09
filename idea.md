@@ -8,7 +8,8 @@ annotations:
   text: {'*': '_:body-text#string'}              
   userlink: {'*': '_:userlink#url'}              
   username: {'*': '_:username#string'}           
-author:                 
+author:
+  '*': '_:author'
   date: {'*': '_:creation-date#isodate'}         
   userlink: {'*': '_:userlink#url'}              
   username: {'*': '_:username#string'}           
