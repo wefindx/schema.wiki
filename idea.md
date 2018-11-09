@@ -24,7 +24,8 @@ links:
     username: {'*': '_:username#string'}                        
 subcategory: {'*': '_:subcategory#string'}       
 title: {'*': '_:title#string'}                   
-votes:                  
+votes:
+  "*": "_:vote"
   negative: {'*': '_:positive-vote-count#integer'}                                                
   positive: {'*': '_:negative-vote-count#integer'}
 ```
