@@ -4,7 +4,7 @@
 annotations:            
 - '*': _:comment#object 
   date: {'*': '_:creation-date#isodate'}         
-  last_modified: {'*': '_:last-updated#date'}    
+  last_modified: {'*': '_:last-updated#isodate'}    
   text: {'*': '_:body-text#string'}              
   userlink: {'*': '_:userlink#url'}              
   username: {'*': '_:username#string'}           
@@ -18,7 +18,7 @@ category: {'*': '_:category#string'}
 links:
   - '*': '_:link#object'
     date: {'*': '_:creation-date#isodate'}
-    last_modified: {'*': '_:last-updated#date'}
+    last_modified: {'*': '_:last-updated#isodate'}
     link: {'*': '_:url#url'}
     title: {'*': '_:title#string'}
     userlink: {'*': '_:userlink#url'}
