@@ -42,7 +42,7 @@ type: {'*': ''}
 '_:extends': IN:wefindx/idea#halfbakery
 ```
 
-## metaculus.com
+## metaculus
 ```yaml
 '*': ''            
 activity: {'*': ''}                    
