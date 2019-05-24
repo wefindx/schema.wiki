@@ -1,3 +1,12 @@
-Here, you will find the concepts, that we have defined to represent meanings, that are helpful to make queries to databases of things expressed in terms of those meanings. The way how this place works, is a bit similar to how [WikiData](https://wikidata.org) works. We store concept definitions and concept aliases in various languages, and also references to formats, in which these concepts are expressed.
+# WeFindX terminology.
 
-The wiki is primarily written in MarkDown and pieces of YAML embedded within it, that enable to define types and instances.
+The terminogy for `::wefindx` namespace of [MFT-1](https://book.mindey.com/metaformat/0002-data-object-format/0002-data-object-format.html).
+
+See the repo [wiki](../../wiki) for content.
+
+## Usage
+
+The concepts of this wiki are available via URLs, for example, `https://github.com/wefindx/-/wiki/topic#new`, which can be shortened by `metawiki` (PyPI package) the below mutually equivalent expressions:
+
+- `metawiki.name_to_url('::wefindx/topic#new')`
+- `metawiki.ext2url('_wefindx@topic$new')`
