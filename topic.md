@@ -39,7 +39,6 @@ type: {'*': ''}
 
 ## halfbakery
 ```yaml
-'*': _:wefindx/idea#object      
 annotations:            
 - '*': _:comment#object 
   date: {'*': '_:creation-date#isodate'}         
