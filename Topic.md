@@ -69,7 +69,7 @@ votes:
   positive: {'*': '_:negative-vote-count#integer'}
 ```
 
-## metaculus
+## metaculus.com
 ```yaml
 '*': ''            
 activity: {'*': ''}                    
