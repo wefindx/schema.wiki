@@ -1,4 +1,4 @@
-## halfbakery
+## halfbakery.com
 ```yaml
 '*': _:user#object      
 bio:                    
