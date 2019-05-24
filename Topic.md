@@ -37,7 +37,7 @@ pk: {'*': ''}
 type: {'*': ''}
 ```
 
-## halfbakery
+## halfbakery.com
 ```yaml
 annotations:            
 - '*': _:comment#object 
