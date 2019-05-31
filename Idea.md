@@ -1,12 +1,12 @@
 ## halfbakery.com
 ```yaml
 meal:
-  '*': ''
+  '*': 'meal#decimal'
 votes:
   negative:
-    '*': ''
+    '*': 'negative#decimal'
   positive:
-    '*': ''
+    '*': 'positive#decimal'
 title:
   '*': ''
 subtitle:
@@ -20,34 +20,34 @@ username:
 userlink:
   '*': ''
 created_date:
-  '*': ''
+  '*': 'created_date#isodate'
 updated_date:
-  '*': ''
+  '*': 'updated_date#isodate'
 annotations:
-- '*': ''      
+- '*': ''
   created_date:
-    '*': ''
+    '*': 'created_date#isodate'
   text:
     '*': ''
   username:
     '*': ''
   userlink:
-    '*': ''                                                                                   
-author:    
+    '*': ''
+author:
   userlink_guess:
     '*': ''
   username:
     '*': ''
-links:   
+links:
 - '*': ''
-  '-':   
+  '-':
     '*': ''
   created_date:
-    '*': ''
-  text:    
+    '*': 'created_date#isodate'
+  text:
     '*': ''
   updated_date:
-    '*': ''
+    '*': 'updated_date#isodate'
   userlink:
     '*': ''
   username:
