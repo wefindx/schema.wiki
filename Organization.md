@@ -235,3 +235,58 @@ relationships:
 type: {'*': ''}
 uuid: {'*': ''}
 ```
+
+## abalt.lt
+```yaml
+{"*": "",
+ "Adresas": {"*": ""},
+ "Ekonominė būklė": {"*": ""},
+ "El. p.": {"*": ""},
+ "Kreditavimo rizika": {"*": ""},
+ "Kredito istorija": [{"*": "",
+                       "Apyvarta": {"*": ""},
+                       "EBIT (EUR)": {"*": ""},
+                       "Pelnas vienam darbuotojui (EUR)": {"*": ""},
+                       "Skolos / Nuosavybe rodiklis": {"*": ""},
+                       "Year": {"*": ""}}],
+ "Kredito istorijos būklė": {"*": ""},
+ "PVM mokėtojo kodas": {"*": ""},
+ "Tel. nr.": {"*": ""},
+ "Tinklapis": {"*": ""},
+ "Veiklos sritis": {"*": ""},
+ "Vidutinio atlyginimo būklė": {"*": ""},
+ "average_salary": {"*": ""},
+ "company_name": {"*": ""},
+ "employees_count": {"*": ""},
+ "updated_date": {"*": ""},
+ "Įmonės kodas": {"*": ""},
+ "Įmonės statusas": {"*": ""},
+ "Įmonės vadovas": {"*": ""},
+ "Įsiskolinimai SoDrai": {"*": ""}}
+```
+
+## atvira.sodra.lt
+```yaml
+{"*": "",
+ "ecoActCode": {"*": ""},
+ "ecoActName": {"*": ""},
+ "jarCode": {"*": ""},
+ "lookupId": {"*": ""},
+ "municipality": {"*": ""},
+ "name": {"*": ""},
+ "series": [{"*": "",
+             "avgWage": {"*": ""},
+             "avgWage2": {"*": ""},
+             "month": {"*": ""},
+             "numInsured": {"*": ""},
+             "numInsured2": {"*": ""},
+             "tax": {"*": ""}}],
+ "shortname": {"*": ""},
+ "stats": {"darbuotoju prarasta (max. - dabar)": {"*": ""},
+           "darbuotoju prieaugiai nuo vidurkio": {"*": ""},
+           "darbuotoju sk. dabar": {"*": ""},
+           "darbuotoju sk. vidurkis": {"*": ""},
+           "lyginant su mėnesiu": {"*": ""},
+           "naujausias zemiau vidurkio menuo": {"*": ""},
+           "paskutinio men. darbuotoju kastai": {"*": ""}}}
+```
