@@ -7,7 +7,7 @@ descriptions:
   en: subject of discussion
 ```
 
-# infty.xyz-topic
+## infty.xyz-topic
 ```yaml
 '*': ''
 _id: {'*': ''}
@@ -37,7 +37,7 @@ pk: {'*': ''}
 type: {'*': ''}
 ```
 
-# halfbakery.com-idea
+## halfbakery.com-idea
 ```yaml
 annotations:            
 - '*': _:comment#object 
@@ -69,7 +69,7 @@ votes:
   positive: {'*': '_:negative-vote-count#integer'}
 ```
 
-# metaculus.com-question
+## metaculus.com-question
 ```yaml
 {"count": {"*": ""},
  "next": {"*": ""},
