@@ -1,4 +1,4 @@
-## sl4.org
+# sl4.org
 ```yaml
 '*': ''
 attachment: {'*': ''}
@@ -16,4 +16,9 @@ received: {'*': ''}
 sent: {'*': ''}
 subject: {'*': ''}
 raw: {'*': ''}
+```
+
+# test
+```yaml
+{'a': {'*': 'b'}, '*': ''}
 ```
