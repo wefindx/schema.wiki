@@ -20,5 +20,7 @@ raw: {'*': ''}
 
 # test
 ```
-{'a': {'*': 'price#eur|to.integer'}, '*': 'sale'}
+{'*': 'sale',
+ 'a': {'*': 'price#eur|to.integer'},
+ 'b': {'*': 'timestamp#seconds|to.isodate'}}
 ```
