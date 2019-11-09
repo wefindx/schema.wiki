@@ -22,5 +22,5 @@ raw: {'*': ''}
 ```
 {'*': 'sale',
  'a': {'*': 'price#eur|to.decimal'},
- 'b': {'*': 'timestamp#seconds|to.unixtime'}}
+ 'b': {'*': 'timestamp#seconds|to.decimal'}}
 ```
