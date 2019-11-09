@@ -7,7 +7,7 @@ descriptions:
   en: subject of discussion
 ```
 
-## inf.li
+# infty.xyz-topic
 ```yaml
 '*': ''
 _id: {'*': ''}
@@ -37,7 +37,7 @@ pk: {'*': ''}
 type: {'*': ''}
 ```
 
-## halfbakery.com
+# halfbakery.com-idea
 ```yaml
 annotations:            
 - '*': _:comment#object 
@@ -69,7 +69,7 @@ votes:
   positive: {'*': '_:negative-vote-count#integer'}
 ```
 
-## metaculus.com
+# metaculus.com-question
 ```yaml
 '*': ''            
 activity: {'*': ''}
@@ -82,7 +82,7 @@ id: {'*': ''}
 last_activity_time: {'*': ''}
 metaculus_prediction:
 - {'*': ''}
-page_url: {'*': ''}
+page_url: {'*': 'GH:wefindx/terms/Address#location-url-nestedorderedset'}
 possibilities:
   type: {'*': ''}
 prediction_timeseries:
@@ -93,7 +93,7 @@ prediction_timeseries:
     num: {'*': ''}
     var: {'*': ''}
   num_predictions: {'*': ''}
-  t: {'*': 'TIME'}
+  t: {'*': 'GH:wefindx/terms/Timestamp#time-dates-real1dpoint'}
 publish_time: {'*': ''}
 resolution: {'*': ''}                  
 resolve_time: {'*': ''}                
@@ -103,7 +103,7 @@ url: {'*': ''}
 votes: {'*': ''}
 ```
 
-## community.singularitynet.io
+## community.singularitynet.io-post
 ```yaml
 '*': ''
 categories:
