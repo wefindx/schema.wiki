@@ -20,5 +20,5 @@ raw: {'*': ''}
 
 # test
 ```
-{'a': {'*': 'price#eur|to.string'}, '*': 'sale'}
+{'a': {'*': 'price#eur|to.integer'}, '*': 'sale'}
 ```
