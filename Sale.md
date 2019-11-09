@@ -1,6 +1,6 @@
 # test
 ```
 {'*': 'sale',
- 'a': {'*': 'price#value-EUR|to.decimal'},
- 'b': {'*': 'timestamp#time-UnixSeconds|to.decimal'}}
+ 'a': {'*': 'price#EUR|to.decimal'},
+ 'b': {'*': 'timestamp#UnixSeconds|to.decimal'}}
 ```
