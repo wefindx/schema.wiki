@@ -299,7 +299,7 @@ uuid: {'*': ''}
  'Draudėjo kodas (code)': {'*': 'code'},
  'Ekonominės veiklos rūšies kodas(ecoActCode)': {'*': 'ecoActCode'},
  'Ekonominės veiklos rūšies pavadinimas(ecoActName)': {'*': 'ecoActName'},
- 'Juridinių asmenų registro kodas (jarCode)': {'*': 'jarCode'},
+ 'Juridinių asmenų registro kodas (jarCode)': {'*': 'gleif-L1:LegalEntityIdentifierRegistryEntry'},
  'Mėnuo (month)': {'*': 'month'},
  'Pavadinimas (name)': {'*': 'dbpedia-owl:Organisation'},
  'Savivaldybė, kurioje registruota(municipality)': {'*': 'dbpedia-owl:municipality'},
