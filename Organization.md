@@ -1,4 +1,4 @@
-## foundationcenter.org.cn
+# foundationcenter.org.cn
 ```yaml
 '*': ''                 
 动态:                   
@@ -92,7 +92,7 @@
     '5': {'*': ''}      
 ```
 
-## crunchbase.com
+# crunchbase.com
 ```yaml
 '*': ''
 properties:
@@ -236,7 +236,7 @@ type: {'*': ''}
 uuid: {'*': ''}
 ```
 
-## abalt.lt
+# abalt.lt
 ```yaml
 {"*": "",
  "Adresas": {"*": ""},
@@ -265,7 +265,7 @@ uuid: {'*': ''}
  "Įsiskolinimai SoDrai": {"*": ""}}
 ```
 
-## atvira.sodra.lt
+# atvira.sodra.lt
 ```yaml
 {"*": "",
  "ecoActCode": {"*": ""},
@@ -289,4 +289,21 @@ uuid: {'*': ''}
            "lyginant su mėnesiu": {"*": ""},
            "naujausias zemiau vidurkio menuo": {"*": ""},
            "paskutinio men. darbuotoju kastai": {"*": ""}}}
+```
+
+# atvira.sodra-test
+```
+{'*': 'X',
+ 'Apdraustųjų skaičius (numInsured)': {'*': 'A'},
+ 'Apdraustųjų skaičius II (numInsured2)': {'*': 'B'},
+ 'Draudėjo kodas (code)': {'*': 'C'},
+ 'Ekonominės veiklos rūšies kodas(ecoActCode)': {'*': 'D'},
+ 'Ekonominės veiklos rūšies pavadinimas(ecoActName)': {'*': 'E'},
+ 'Juridinių asmenų registro kodas (jarCode)': {'*': 'F'},
+ 'Mėnuo (month)': {'*': 'G'},
+ 'Pavadinimas (name)': {'*': 'H'},
+ 'Savivaldybė, kurioje registruota(municipality)': {'*': 'I'},
+ 'Valstybinio socialinio draudimo įmoka (tax)': {'*': 'J|to.string'},
+ 'Vidutinis darbo užmokestis (avgWage)': {'*': 'K'},
+ 'Vidutinis darbo užmokestis II (avgWage2)': {'*': 'L'}}
 ```
