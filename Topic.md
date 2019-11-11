@@ -72,21 +72,21 @@ votes:
 ## metaculus.com-question
 ```yaml
 '*': GH:wefindx/schema/Topic#metaculuscom-question
-count: ''
-next: ''
-previous: ''
+count: 'rest:PageCount'
+next: 'rest:Next'
+previous: 'rest:previous'
 results:
-- '*': ''
-  activity: ''
-  author: ''
-  can_use_powers: ''
-  close_time: ''
-  comment_count: ''
-  created_time: ''
-  id: ''
-  last_activity_time: ''
-  metaculus_prediction: ''
-  page_url: GH:wefindx/terms/Address#location-url-nestedorderedset|to.string
+- '*': 'rest:results'
+  activity: 'metaculus:activity'
+  author: 'metaculus:author'
+  can_use_powers: 'metaculus:can_use_powers'
+  close_time: 'metaculus:close_time'
+  comment_count: 'forums:comment_count'
+  created_time: 'db:created_time'
+  id: 'db:primary_key'
+  last_activity_time: 'forums:last_activity_time'
+  metaculus_prediction: 'metaculus:prediction'
+  page_url: 'rest:pageurl'
   possibilities:
     format: ''
     high: ''
