@@ -71,47 +71,55 @@ votes:
 
 ## metaculus.com-question
 ```yaml
-{"count": {"*": ""},
- "next": {"*": ""},
- "previous": {"*": ""},
- "results": [{"url": {"*": ""},
-   "page_url": {"*": "GH:wefindx/terms/Address#location-url-nestedorderedset|to.string"},
-   "id": {"*": ""},
-   "author": {"*": ""},
-   "title": {"*": ""},
-   "status": {"*": ""},
-   "resolution": {"*": ""},
-   "created_time": {"*": ""},
-   "publish_time": {"*": ""},
-   "close_time": {"*": ""},
-   "resolve_time": {"*": ""},
-   "possibilities": {"low": {"*": ""},
-    "high": {"*": ""},
-    "type": {"*": ""},
-    "scale": {"max": {"*": ""}, "min": {"*": ""}, "deriv_ratio": {"*": ""}},
-    "format": {"*": ""}},
-   "can_use_powers": {"*": ""},
-   "last_activity_time": {"*": ""},
-   "activity": {"*": ""},
-   "comment_count": {"*": ""},
-   "votes": {"*": ""},
-   "prediction_timeseries": [{"t": {"*": "GH:wefindx/terms/Timestamp#time-dates-real1dpoint|to.integer"},
-     "distribution": {"s": {"*": ""},
-      "x0": {"*": ""},
-      "low": {"*": ""},
-      "num": {"*": ""},
-      "high": {"*": ""},
-      "kind": {"*": ""}},
-     "num_predictions": {"*": ""},
-     "community_prediction": {"q1": {"*": ""},
-      "q2": {"*": ""},
-      "q3": {"*": ""},
-      "low": {"*": ""},
-      "high": {"*": ""}},
-     "*": ""}],
-   "metaculus_prediction": [{"*": ""}],
-   "*": ""}],
- "*": ""}
+'*': GH:wefindx/schema/Topic#metaculuscom-question
+count: ''
+next: ''
+previous: ''
+results:
+- '*': ''
+  activity: ''
+  author: ''
+  can_use_powers: ''
+  close_time: ''
+  comment_count: ''
+  created_time: ''
+  id: ''
+  last_activity_time: ''
+  metaculus_prediction: ''
+  page_url: GH:wefindx/terms/Address#location-url-nestedorderedset|to.string
+  possibilities:
+    format: ''
+    high: ''
+    low: ''
+    scale:
+      deriv_ratio: ''
+      max: ''
+      min: ''
+    type: ''
+  prediction_timeseries:
+  - '*': ''
+    community_prediction:
+      high: ''
+      low: ''
+      q1: ''
+      q2: ''
+      q3: ''
+    distribution:
+      high: ''
+      kind: ''
+      low: ''
+      num: ''
+      s: ''
+      x0: ''
+    num_predictions: ''
+    t: GH:wefindx/terms/Timestamp#time-dates-real1dpoint|to.integer
+  publish_time: ''
+  resolution: ''
+  resolve_time: ''
+  status: ''
+  title: ''
+  url: ''
+  votes: ''
 ```
 
 ## community.singularitynet.io-post
