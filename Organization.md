@@ -301,7 +301,7 @@ uuid: {'*': ''}
  'Ekonominės veiklos rūšies pavadinimas(ecoActName)': {'*': 'ecoActName'},
  'Juridinių asmenų registro kodas (jarCode)': {'*': 'jarCode'},
  'Mėnuo (month)': {'*': 'month'},
- 'Pavadinimas (name)': {'*': 'name'},
+ 'Pavadinimas (name)': {'*': 'dbpedia-owl:Organisation'},
  'Savivaldybė, kurioje registruota(municipality)': {'*': 'dbpedia-owl:municipality'},
  'Valstybinio socialinio draudimo įmoka (tax)': {'*': 'tax|to.string'},
  'Vidutinis darbo užmokestis (avgWage)': {'*': 'avgWage'},
