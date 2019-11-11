@@ -302,7 +302,7 @@ uuid: {'*': ''}
  'Juridinių asmenų registro kodas (jarCode)': {'*': 'jarCode'},
  'Mėnuo (month)': {'*': 'month'},
  'Pavadinimas (name)': {'*': 'name'},
- 'Savivaldybė, kurioje registruota(municipality)': {'*': 'municipality'},
+ 'Savivaldybė, kurioje registruota(municipality)': {'*': 'dbpedia-owl:municipality'},
  'Valstybinio socialinio draudimo įmoka (tax)': {'*': 'tax|to.string'},
  'Vidutinis darbo užmokestis (avgWage)': {'*': 'avgWage'},
  'Vidutinis darbo užmokestis II (avgWage2)': {'*': 'avgWage2'}}
