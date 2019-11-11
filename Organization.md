@@ -293,17 +293,17 @@ uuid: {'*': ''}
 
 # atvira.sodra-test
 ```
-{'*': 'X',
- 'Apdraustųjų skaičius (numInsured)': {'*': 'A'},
- 'Apdraustųjų skaičius II (numInsured2)': {'*': 'B'},
- 'Draudėjo kodas (code)': {'*': 'C'},
- 'Ekonominės veiklos rūšies kodas(ecoActCode)': {'*': 'D'},
- 'Ekonominės veiklos rūšies pavadinimas(ecoActName)': {'*': 'E'},
- 'Juridinių asmenų registro kodas (jarCode)': {'*': 'F'},
- 'Mėnuo (month)': {'*': 'G'},
- 'Pavadinimas (name)': {'*': 'H'},
- 'Savivaldybė, kurioje registruota(municipality)': {'*': 'I'},
- 'Valstybinio socialinio draudimo įmoka (tax)': {'*': 'J|to.string'},
- 'Vidutinis darbo užmokestis (avgWage)': {'*': 'K'},
- 'Vidutinis darbo užmokestis II (avgWage2)': {'*': 'L'}}
+{'*': 'Company',
+ 'Apdraustųjų skaičius (numInsured)': {'*': 'numInsured'},
+ 'Apdraustųjų skaičius II (numInsured2)': {'*': 'numInsured2'},
+ 'Draudėjo kodas (code)': {'*': 'code'},
+ 'Ekonominės veiklos rūšies kodas(ecoActCode)': {'*': 'ecoActCode'},
+ 'Ekonominės veiklos rūšies pavadinimas(ecoActName)': {'*': 'ecoActName'},
+ 'Juridinių asmenų registro kodas (jarCode)': {'*': 'jarCode'},
+ 'Mėnuo (month)': {'*': 'month'},
+ 'Pavadinimas (name)': {'*': 'name'},
+ 'Savivaldybė, kurioje registruota(municipality)': {'*': 'municipality'},
+ 'Valstybinio socialinio draudimo įmoka (tax)': {'*': 'tax|to.string'},
+ 'Vidutinis darbo užmokestis (avgWage)': {'*': 'avgWage'},
+ 'Vidutinis darbo užmokestis II (avgWage2)': {'*': 'avgWage2'}}
 ```
