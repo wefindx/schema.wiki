@@ -1,1 +1,1 @@
-Let Everything Exist `*` More info: [metaformat](https://book.mindey.com/metaformat/0002-data-object-format/0002-data-object-format.html#namespaces-for-concepts).
+Let Everything Exist `*` More info: [metaformat](https://infty.xyz/#/en/@/topic/863).
