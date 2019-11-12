@@ -1,6 +1,6 @@
 # atviriduomenys.lt
 ```yaml
-'*': 'dset:dataset'
+'*': dset:dataset
 title: dset:title
 name: dset:name
 owner: dset:owner
