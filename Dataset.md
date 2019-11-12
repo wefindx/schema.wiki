@@ -1,26 +1,34 @@
 # atviriduomenys.lt
 ```yaml
-{'*': '',
- 'name': 'dset:name',
- 'title': 'dset:title:',
- 'description': 'dset:description',
- 'type': 'dset:type',
- 'version': 'dset:version',
- 'date': 'dset:date',
- 'website': 'dset:website',
- 'owner': 'dset:owner',
- 'stars': 'dset:stars',
- 'flags': 'dset:flags',
- 'resources': {'*': 'dset:resources',
-  '[r-name]': {'dset:resource.name': '',
-   'source': 'dset:resource.source',
-   'objects': {'*': 'dset:resource.objects',
-    '': {'[o-name]': {'*': 'dset:object.name',
-      'stars': 'dset:stars',
-      'flags': [{'*': 'dset:flags'}],
-      'source': 'dset:object.source',
-      'properties': {'[p-name]': {'*': 'dset:property.name',
-        'type': 'dset:property.type',
-        'stars': 'dset:property.stars',
-        'flags': [{'*': 'dset:flags'}]}}}}}}}}
+'*': ''
+title: dset:title
+name: dset:name
+owner: dset:owner
+type: dset:type
+version: dset:version
+website: dset:website
+date: dset:date
+description: dset:description
+stars: dset:stars
+flags: dset:flags
+resources:
+  '*': dset:resources
+  ? ''
+  : '*': dset:resource.name
+    source: dset:resource.source
+    objects:
+      '*': dset:resource.objects
+      ? ''
+      : '*': dset:object.name
+        source: dset:object.source
+        stars: dset:stars
+        flags:
+        - '*': dset:flags
+        properties:
+          ? ''
+          : '*': dset:property.name
+            type: dset:property.type
+            flags:
+            - '*': dset:flags
+            stars: dset:stars
 ```
