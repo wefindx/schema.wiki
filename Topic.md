@@ -105,6 +105,7 @@ results:
       q2: ''
       q3: ''
     distribution:
+      '*': 'stats:distribution'
       high: ''
       kind: ''
       low: ''
@@ -112,14 +113,14 @@ results:
       s: ''
       x0: ''
     num_predictions: ''
-    t: GH:wefindx/terms/Timestamp#time-dates-real1dpoint|to.integer
-  publish_time: ''
-  resolution: ''
-  resolve_time: ''
-  status: ''
-  title: ''
-  url: ''
-  votes: ''
+    t: stats:timeseries_index|to.unixtime
+  publish_time: 'forums:published_time'
+  resolution: 'metaculus:resolution'
+  resolve_time: 'metaculus:resolve_time'
+  status: 'metaculus:status'
+  title: 'forums:title'
+  url: 'rest:detail_view'
+  votes: 'forums:votes'
 ```
 
 ## community.singularitynet.io-post
