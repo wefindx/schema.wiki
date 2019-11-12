@@ -293,17 +293,16 @@ uuid: {'*': ''}
 
 # atvira.sodra-test
 ```
-{'*': 'Company',
- 'Apdraustųjų skaičius (numInsured)': {'*': 'numInsured', 'description': 'apdraustųjų skaičius'},
+{'Apdraustųjų skaičius (numInsured)': {'*': 'numInsured', 'description': 'apdraustųjų skaičius'},
  'Apdraustųjų skaičius II (numInsured2)': {'*': 'numInsured2', 'description': 'apdraustųjų, dirbančių pagal autorines sutartis, sporto ir atlikėjo veiklos sutartis, gaunančių tantjemas, skaičius'},
  'Draudėjo kodas (code)': {'*': 'code', 'description': 'draudėjo kodas'},
  'Ekonominės veiklos rūšies kodas(ecoActCode)': {'*': 'ecoActCode'},
  'Ekonominės veiklos rūšies pavadinimas(ecoActName)': {'*': 'ecoActName'},
- 'Juridinių asmenų registro kodas (jarCode)': {'*': 'gleif-L1:LegalEntityIdentifierRegistryEntry', 'description': 'įmonės juridinių asmenų registro kodas'},
+ 'Juridinių asmenų registro kodas (jarCode)': {'*': 'jarCode', 'description': 'įmonės juridinių asmenų registro kodas'},
  'Mėnuo (month)': {'*': 'month', 'description': 'įrašo mėnuo formatu yyyymm (pvz. 201701)'},
- 'Pavadinimas (name)': {'*': 'dbpedia-owl:Organisation', 'description': 'įmonės pavadinimas'},
- 'Savivaldybė, kurioje registruota(municipality)': {'*': 'dbpedia-owl:municipality'},
- 'Valstybinio socialinio draudimo įmoka (tax)': {'*': 'tax|to.string', 'description': 'valstybinio socialinio draudimo įmokų suma'},
+ 'Pavadinimas (name)': {'*': 'name', 'description': 'įmonės pavadinimas'},
+ 'Savivaldybė, kurioje registruota(municipality)': {'*': 'municipality'},
+ 'Valstybinio socialinio draudimo įmoka (tax)': {'*': 'tax', 'description': 'valstybinio socialinio draudimo įmokų suma'},
  'Vidutinis darbo užmokestis (avgWage)': {'*': 'avgWage', 'description': 'Vidutinis darbo užmokestis (neatskaičius mokesčių) darbuotojams, dirbantiems pagal darbo sutartis ir valstybės tarnautojams'},
  'Vidutinis darbo užmokestis II (avgWage2)': {'*': 'avgWage2', 'description': 'Vidutinis darbo užmokestis (neatskaičius mokesčių) darbuotojams, dirbantiems pagal autorines sutartis, sporto ir atlikėjo veiklos sutartis, gaunantiems tantjemas'}}
 ```
