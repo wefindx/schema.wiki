@@ -1,5 +1,5 @@
 # atviriduomenys.lt
-```
+```yaml
 {'*': '',
  'name': '',
  'title': '',
