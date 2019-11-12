@@ -99,21 +99,22 @@ results:
   prediction_timeseries:
   - '*': ''
     community_prediction:
-      high: ''
-      low: ''
-      q1: ''
-      q2: ''
-      q3: ''
+      '*': 'metaculus:community'
+      high: 'stats:sample_maximum'
+      low: 'stats:sample_minimum'
+      q1: 'stats:lower_quartile'
+      q2: 'stats:median'
+      q3: 'stats:upper_quartile'
     distribution:
       '*': 'stats:distribution'
-      high: ''
-      kind: ''
-      low: ''
-      num: ''
-      s: ''
+      high: 'stats:sample_maximum'
+      kind: 'stats:probability_distribution'
+      low: 'stats:sample_minimum'
+      num: 'stats:sample_size'
+      s: 'stats:standard_deviation'
       x0: ''
     num_predictions: ''
-    t: stats:timeseries_index|to.unixtime
+    t: stats:timeseries_index|lambda x: to.unixtime(x).isoformat()
   publish_time: 'forums:published_time'
   resolution: 'metaculus:resolution'
   resolve_time: 'metaculus:resolve_time'
