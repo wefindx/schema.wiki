@@ -71,9 +71,8 @@ votes:
 
 ## metaculus.com-question
 ```yaml
-'*': GH:wefindx/schema/Topic#metaculuscom-question
-count: 'rest:PageCount'
-next: 'rest:Next'
+count: 'rest:page_count'
+next: 'rest:next'
 previous: 'rest:previous'
 results:
 - '*': 'rest:results'
